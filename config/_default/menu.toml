@@ -1,16 +1,16 @@
 # Configure main menu and social menu
-#[[main]]
-#identifier = "home"
-#name = "Home"
-#url = "/"
-#[main.params]
-#icon = "home"
-#newtab = true
+[[main]]
+identifier = "home"
+name = "首页"
+url = "/"
+weight = 1
+[main.params]
+icon = "home"
 
 [[social]]
     identifier = "github"
     name       = "GitHub"
-    url        = "https://github.com/CaiJimmy/hugo-theme-stack"
+    url        = "https://github.com/TyreseSmart"
 
     [social.params]
         icon = "brand-github"
@@ -18,7 +18,15 @@
 [[social]]
     identifier = "twitter"
     name       = "Twitter"
-    url        = "https://twitter.com"
+    url        = "http://x.com/tyresesmart"
 
     [social.params]
         icon = "brand-twitter"
+
+[[social]]
+    identifier = "xiaohongshu"
+    name       = "小红书"
+    url        = "https://www.xiaohongshu.com/user/profile/61cfd54300000000100060da"
+
+    [social.params]
+        icon = "xiaohongshu"

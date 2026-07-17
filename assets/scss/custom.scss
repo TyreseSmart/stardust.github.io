@@ -1,3 +1,40 @@
 /*
     You can add your own custom styles here.
 */
+
+/* 侧边栏搜索框：让占位文字与搜索图标垂直居中对齐 */
+.search-form.widget {
+    /* 主题原本为“浮动标签”预留了上重下轻的内边距（上 30px、下 15px），
+       但该标签在 zh-cn 下未渲染（为空），导致占位文字被下推、与居中的图标错位。
+       这里改为上下对称内边距，使占位文字垂直居中。 */
+    input {
+        padding-top: var(--spacing-lg);
+        padding-bottom: var(--spacing-lg);
+    }
+
+    /* 用 flex 保证放大镜图标在按钮内严格垂直、水平居中 */
+    button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+/* 暗色/亮色模式切换标签：亮色模式显示"暗色"，暗色模式显示"亮色" */
+#dark-mode-toggle {
+    .light-mode-label {
+        display: none;
+    }
+}
+
+[data-scheme="dark"] {
+    #dark-mode-toggle {
+        .dark-mode-label {
+            display: none;
+        }
+
+        .light-mode-label {
+            display: unset;
+        }
+    }
+}

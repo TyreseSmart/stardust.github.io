@@ -1,20 +1,22 @@
 ---
-title: Hello World
-description: Welcome to Hugo Theme Stack
+title: 你好世界
+description: 
 slug: hello-world
-date: 2022-03-06 00:00:00+0000
-image: cover.jpg
+date: 2026-07-17 00:00:00+0000
+image: 
 categories:
-    - Example Category
 tags:
-    - Example Tag
+    - 编程
 weight: 1       # You can add weight to some posts to override the default sorting (date descending)
 ---
 
-Welcome to Hugo theme Stack. This is your first post. Edit or delete it, then start writing!
+## 我的第一段代码
 
-For more information about this theme, check the documentation: https://stack.jimmycai.com/
+编程界有一个约定俗成的传统——每个初学者运行的第一段程序，都是 Hello World。编程界相信，当你刚接触一门新语言时，如果首先用它写一个在屏幕上显示 "Hello, world!" 的程序，会给你带来好运。
 
-Want a site like this? Check out [hugo-theme-stack-stater](https://github.com/CaiJimmy/hugo-theme-stack-starter)
+2024年2月29日，在上完柴老师的 Python 程序设计课后，我回到宿舍，打开了电脑，敲下了人生中第一段 Python 程序。
 
-> Photo by [Pawel Czerwinski](https://unsplash.com/@pawel_czerwinski) on [Unsplash](https://unsplash.com/)
+```python
+print("Hello world!")
+```
+

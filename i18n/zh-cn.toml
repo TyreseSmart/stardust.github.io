@@ -1,0 +1,5 @@
+[search]
+    placeholder = "搜点什么..."
+
+[article]
+    readingTime = "阅读时长: {{ .Count }} 分钟"
