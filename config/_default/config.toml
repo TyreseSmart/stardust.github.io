@@ -1,5 +1,5 @@
 # Change baseurl before deploy
-baseurl = "https://stardust.github.io/"
+baseurl = "https://timpeter0.github.io/"
 locale  = "zh-cn"
 title = "stardust"
 

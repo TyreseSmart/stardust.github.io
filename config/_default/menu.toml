@@ -10,7 +10,7 @@ icon = "home"
 [[social]]
     identifier = "github"
     name       = "GitHub"
-    url        = "https://github.com/TyreseSmart"
+    url        = "https://github.com/TimPeter0"
 
     [social.params]
         icon = "brand-github"
@@ -18,7 +18,7 @@ icon = "home"
 [[social]]
     identifier = "twitter"
     name       = "Twitter"
-    url        = "http://x.com/tyresesmart"
+    url        = "https://x.com/timpeter0"
 
     [social.params]
         icon = "brand-twitter"
